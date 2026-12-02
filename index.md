@@ -6,6 +6,10 @@ permalink: /
 
 Apps by Studio Vikings.
 
-- [Ourhold]({{ "/ourhold/" | relative_url }}): a calm chore planner for shared homes
+## Ourhold
+
+A calm chore planner for shared homes.
+
+- [Privacy policy]({{ "/ourhold/" | relative_url }})
 
 Contact: studio.vikings.apps@gmail.com
