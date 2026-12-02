@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Privacy policies
+title: Studio Vikings
 permalink: /
 ---
 
-Privacy policies for apps by Studio Vikings.
+Apps by Studio Vikings.
 
 - [Ourhold]({{ "/ourhold/" | relative_url }}): a calm chore planner for shared homes
 
