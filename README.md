@@ -4,5 +4,7 @@ Published with GitHub Pages at https://studiovikingsapps.github.io/
 
 - Ourhold: `ourhold.md` → https://studiovikingsapps.github.io/ourhold/
 
-The source of truth for each policy lives in the app's own repository (Ourhold: `docs/privacy-policy.md` in
-`studiovikingsapps/chores`). Update it there first, then copy the body here.
+- Last Tram Home: `last-tram-home.md` → https://studiovikingsapps.github.io/last-tram-home/
+
+The source of truth for each policy is `docs/privacy-policy.md` in its app repository.
+Update it there first, then copy the body here.
