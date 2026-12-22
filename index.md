@@ -11,6 +11,7 @@ Apps by Studio Vikings.
 A calm chore planner for shared homes.
 
 - [Privacy policy]({{ "/ourhold/" | relative_url }})
+- [Delete your account]({{ "/ourhold/delete-account/" | relative_url }})
 
 ## Last Tram Home
 
