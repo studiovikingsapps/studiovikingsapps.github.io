@@ -19,4 +19,10 @@ A tram junction puzzle game.
 
 - [Privacy policy]({{ "/last-tram-home/" | relative_url }})
 
+## Dearly Folded
+
+A cozy 3D folding puzzle game.
+
+- [Privacy policy]({{ "/dearly-folded/" | relative_url }})
+
 Contact: studio.vikings.apps@gmail.com
