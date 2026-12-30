@@ -14,13 +14,12 @@ Last Tram Home saves your unlocked junctions, current puzzle and timer, personal
 
 ## Rewarded ads
 
-The game shows optional rewarded ads for puzzle helps, crash recovery and trying locked modes. Ads are served through Unity LevelPlay, a mediation service run by Unity Technologies (including ironSource), with Unity Ads, Liftoff (Vungle), Mintegral and InMobi as ad networks that bid to show each ad. On iOS, the game also contains the Google Mobile Ads SDK (Google AdMob), which can serve these ads instead and includes Google's User Messaging Platform. These SDKs may contact their providers while preparing an ad, including before you choose to watch one. From version 0.5.1 on Android, where the game shows an ad privacy message (see below), they start only after you have answered it.
+The game shows optional rewarded ads for puzzle helps, crash recovery and trying locked modes. Ads are served through Unity LevelPlay, a mediation service run by Unity Technologies (including ironSource), with Unity Ads, Liftoff (Vungle) and InMobi as ad networks that bid to show each ad. On iOS, the game also contains the Google Mobile Ads SDK (Google AdMob), which can serve these ads instead and includes Google's User Messaging Platform. These SDKs may contact their providers while preparing an ad, including before you choose to watch one. From version 0.5.1 on Android, where the game shows an ad privacy message (see below), they start only after you have answered it.
 
 The ad providers may collect and process your IP address and approximate location derived from it, device or advertising identifiers where available, your interactions with ads, such as views and taps, and how long you use the app, and diagnostics such as crash or performance information, including app performance data where a provider lists it. Unity also lists purchase history and its own user identifiers in its disclosures. The providers use this information to deliver, personalise where you allow it, and measure ads, for analytics, and to prevent fraud and abuse. They share it with each other and with advertisers as described in their own policies. The SDKs encrypt the information they transmit in transit. For how each provider processes data and how long it keeps it, see:
 
 - Unity (LevelPlay, ironSource and Unity Ads): [Unity Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
 - Liftoff (Vungle): [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
-- Mintegral: [Mintegral Privacy Policy](https://www.mintegral.com/en/privacy)
 - InMobi: [InMobi Privacy Policy](https://www.inmobi.com/privacy-policy)
 - Google (AdMob, iOS only): [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites) and the [Google Privacy Policy](https://policies.google.com/privacy)
 
